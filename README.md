@@ -7,6 +7,6 @@ cd package
 
 node extract-sourcemap.mjs cli.js.map ./your-floder
 
-# ./your-floder is open source
+# ./your-floder is open source  
 
 ```
